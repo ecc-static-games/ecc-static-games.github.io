@@ -43,3 +43,27 @@ h2 { font-size: 1.25rem; margin: 28px 0 8px; }
 .dim { color: var(--dim); }
 ul { padding-left: 1.2em; }
 footer { text-align: center; color: var(--dim); font-size: 0.9rem; padding: 10px 20px 40px; }
+.steps { list-style: none; counter-reset: step; padding-left: 0; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  background: #f0fdf4;
+  border: 2px solid #bbf7d0;
+  border-radius: 16px;
+  padding: 14px 16px 14px 62px;
+  margin-bottom: 12px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  text-align: center;
+  line-height: 32px;
+}
